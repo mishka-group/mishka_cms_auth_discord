@@ -1,3 +1,8 @@
+# Changelog for MishkaCmsAuthDiscord 0.0.5
+
+- Signing in with Discord goes to Assent's own Discord addresses (discord.com, API v10): the extension no longer sets a `base_url` of its own
+- Needs mishka_cms_core 0.0.8; every dependency is at its latest release, including ash 3.39.1, ash_sql 0.9.1, ash_authentication 5.0.0-rc.19 and assent 0.4.0 (the older ones have security advisories)
+
 # Changelog for MishkaCmsAuthDiscord 0.0.4
 
 - Needs mishka_cms_core 0.0.7, which brings mishka_gervaz 0.0.13 and mishka_installer 0.1.18 (an extension archive is checked before it is unpacked)

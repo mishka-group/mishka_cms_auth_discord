@@ -9,7 +9,7 @@ defmodule MishkaCmsAuthDiscord do
   Sign-in methods, where each site switches it on and sets its keys.
 
   Signing in with a Discord account: `Assent.Strategy.Discord` through the core's one provider
-  strategy, at discord.com (Assent's default is the older discordapp.com), with the `identify` and
+  strategy, at Assent's own Discord addresses (discord.com, API v10), with the `identify` and
   `email` scopes and an application made at discord.com/developers/applications. Its OAuth2 redirect
   is the site's `MishkaCmsCore.Accounts.SignInProvider.callback_url/1`. Assent reads Discord's user
   object as claims — its `id` the `sub`, its `verified` the `email_verified` — and an account with no
@@ -25,7 +25,7 @@ defmodule MishkaCmsAuthDiscord do
   @client_secret "auth.providers.discord.client_secret"
 
   @impl true
-  def oauth, do: %{assent: Assent.Strategy.Discord, base_url: "https://discord.com/api"}
+  def oauth, do: %{assent: Assent.Strategy.Discord}
 
   @impl true
   def icon,

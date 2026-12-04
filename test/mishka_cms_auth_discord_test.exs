@@ -24,8 +24,8 @@ defmodule MishkaCmsAuthDiscordTest do
     assert MishkaCmsAuthDiscord.secret(:team_id, "any-site") == :error
   end
 
-  test "speaks to discord.com, not Assent's older discordapp.com" do
-    assert %{base_url: "https://discord.com/api"} = MishkaCmsAuthDiscord.oauth()
+  test "speaks to Discord at Assent's own addresses, with no base_url of its own" do
+    refute Map.has_key?(MishkaCmsAuthDiscord.oauth(), :base_url)
   end
 
   defp behaviours(module),
