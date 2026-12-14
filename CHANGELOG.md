@@ -1,3 +1,9 @@
+# Changelog for MishkaCmsAuthDiscord 0.0.6
+
+- Needs mishka_cms_core 0.0.9; the Discord sign-in itself does not change
+- Every dependency is on its newest release, with Mishka CMS core 0.0.9 (ex_dna 1.6.0, sobelow 0.19.0 and the other dev tools are raised in `mix.exs` to the version in use); bcrypt_elixir 3.3.2 stays behind because ash_authentication and mishka_cms_core require `~> 3.0`
+- `mix hex.audit` reports no retired or vulnerable package
+
 # Changelog for MishkaCmsAuthDiscord 0.0.5
 
 - Signing in with Discord goes to Assent's own Discord addresses (discord.com, API v10): the extension no longer sets a `base_url` of its own
